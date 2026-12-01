@@ -47,3 +47,9 @@ build/
 
 # Local working conventions, not for the public repo
 CLAUDE.md
+
+# Committed on purpose (small, needed for a clean-clone rebuild), see README
+!01_data_raw/**/synthetic_*.csv
+!01_data_raw/niwa_climate/*.csv
+!01_data_raw/stats_nz/*.csv
+!02_data_processed/star_schema/kiwifruit_export.db
