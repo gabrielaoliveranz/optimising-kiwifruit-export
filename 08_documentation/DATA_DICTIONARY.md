@@ -2,7 +2,7 @@
 
 ## Star schema overview
 
-The SQLite database `02_data_processed/kiwifruit_export.db` follows a star schema with one fact table and four dimension tables.
+The SQLite database `02_data_processed/star_schema/kiwifruit_export.db` follows a star schema with one fact table and four dimension tables.
 
 ---
 

@@ -8,7 +8,7 @@
 > (`apophenia_star.db`) for the Power BI dashboard — a different
 > deliverable, not a replacement for these.
 
-Six documented research queries against `02_data_processed/kiwifruit_export.db`. Each query answers a specific business question relevant to operational risk in NZ kiwifruit export.
+Six documented research queries against `02_data_processed/star_schema/kiwifruit_export.db`. Each query answers a specific business question relevant to operational risk in NZ kiwifruit export.
 
 ## Queries
 

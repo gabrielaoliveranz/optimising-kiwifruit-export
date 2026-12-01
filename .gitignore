@@ -44,3 +44,6 @@ build/
 *.db
 *.sqlite
 02_data_processed/star_schema/transform_report.md
+
+# Local working conventions, not for the public repo
+CLAUDE.md
